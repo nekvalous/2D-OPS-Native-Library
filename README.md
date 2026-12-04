@@ -1,11 +1,17 @@
 # ops-split
-OPS SPLIT v1.5.5
 2D Orthogonal Planes Split Native Library
 
 
 
 <img src="OPS%20Figure.png" alt="OPS illustration" width="233">
 
+
+
+1. VERSION AND AUTHOR
+
+Version: 1.5.5
+Name: © Nektarios Valous
+Website: https://nekvalous.github.io
 
 
 WHAT IT DOES
@@ -52,9 +58,6 @@ For compilation, runtime or performance problems, contact Nektarios Valous
 through https://nekvalous.github.io. Include the command and full error
 output, operating system, hardware, compiler and language versions.
 
-
-Nektarios Valous
-Website: https://nekvalous.github.io
 
 Please cite:
 1. Computational workflows for natural and biomedical image processing

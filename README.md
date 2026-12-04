@@ -41,7 +41,6 @@ The following paths are relative to the extracted release's root directory.
 | `CITATIONS.md` | Publication details and links for citation. |
 | `SHA256SUMS` | Checksums of the files in this release package. |
 
-The private source package additionally contains `README_PRIVATE.md`, development tests and tools, current validation records and historical benchmark results. These are not required to use the public package.
 
 ## Support
 
